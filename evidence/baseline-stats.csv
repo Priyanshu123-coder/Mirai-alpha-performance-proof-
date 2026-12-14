@@ -1,0 +1,13 @@
+mode,metric,n,median,min,max,source
+mobile,score,5,0.5800,0.5300,0.6700,evidence/baseline.csv
+mobile,lcp_ms,5,3526.3685,2763.0985,3742.5956,evidence/baseline.csv
+mobile,tbt_ms,5,1338.4416,578.0000,1926.0170,evidence/baseline.csv
+mobile,cls,5,0.0000,0.0000,0.0123,evidence/baseline.csv
+mobile,fcp_ms,5,3526.3685,2763.0985,3742.5956,evidence/baseline.csv
+mobile,si_ms,5,4305.5430,3696.3211,5986.7516,evidence/baseline.csv
+desktop,score,5,0.9200,0.7500,0.9500,evidence/baseline.csv
+desktop,lcp_ms,5,1191.1854,949.5347,1250.3220,evidence/baseline.csv
+desktop,tbt_ms,5,76.5000,18.0000,351.6026,evidence/baseline.csv
+desktop,cls,5,0.0054,0.0054,0.0055,evidence/baseline.csv
+desktop,fcp_ms,5,1191.1854,949.5347,1250.3220,evidence/baseline.csv
+desktop,si_ms,5,1785.6107,1549.1065,2515.7263,evidence/baseline.csv
